@@ -21,3 +21,29 @@ EMP1017	Nikita	IT	57839	Completed	11567.8	11567.8	5	Yes
 EMP1018	Manish	Marketing	40229	Incompleted	4022.9	4022.9	4	No	
 EMP1019	Tina	HR	50373	Completed	7555.95	7555.95	4	Yes	
 EMP1020	Manish	Finance	30000	Incompleted	3000	3000	5	No	
+
+
+Add the Shorthing.................
+A            B
+Aman Khan	Aman Khan
+Riya Sharma	Anjali Mehta
+Suresh Kumar	Arjun Desai
+Pooja Verma	Deepak Rao
+Vikram Singh	Kavita Joshi
+Anjali Mehta	Meena Kumari
+Rajeev Raut	Mohit Sinha
+Nidhi Patel	Neha Bansal
+Arjun Desai	Nidhi Patel
+Kavita Joshi	Pooja Verma
+Deepak Rao	Rajeev Raut
+Meena Kumari	Riya Sharma
+Tushar Yadav	Suresh Kumar
+Neha Bansal	Tushar Yadav
+Mohit Sinha	Vikram Singh
+
+
+
+
+
+
+
